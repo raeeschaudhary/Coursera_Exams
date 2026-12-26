@@ -422,10 +422,10 @@
           <mxGeometry height="20" width="43" x="1480" y="208" as="geometry" />
         </mxCell>
         <mxCell id="Vv8kcUbvljOnGFKPC7q2-109" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="112.5" width="667" x="862" y="249" as="geometry" />
+          <mxGeometry height="105.5" width="667" x="862" y="256" as="geometry" />
         </mxCell>
         <mxCell id="Vv8kcUbvljOnGFKPC7q2-110" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=default;fontStyle=1;fontSize=20;fontFamily=corbel;fillColor=light-dark(#FFFFFF,#281D00);" value="Reason" vertex="1">
-          <mxGeometry height="20" width="80" x="860.75" y="248" as="geometry" />
+          <mxGeometry height="20" width="80" x="866.75" y="248" as="geometry" />
         </mxCell>
         <mxCell id="Vv8kcUbvljOnGFKPC7q2-111" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#00293E;fontStyle=0;fontSize=20;fontFamily=corbel;" value="The individual has a high recidivism risk based on factors including age 27 and criminal history. The current charge is a third-degree felony, and prior offenses and age may contribute to the higher risk of reoffending." vertex="1">
           <mxGeometry height="70" width="653" x="870" y="278" as="geometry" />
