@@ -560,13 +560,13 @@
           <mxGeometry height="70" width="653" x="870" y="278" as="geometry" />
         </mxCell>
         <mxCell id="kBAKJdvhPJrnRxYJMAPV-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="126.5" width="667" x="19" y="186.5" as="geometry" />
+          <mxGeometry height="112.5" width="667" x="19" y="179.5" as="geometry" />
         </mxCell>
         <mxCell id="kBAKJdvhPJrnRxYJMAPV-8" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#00293E;fontStyle=1;fontSize=20;fontFamily=corbel;fillColor=default;" value="Is this person likely to commit a crime in the next 2 years?" vertex="1">
-          <mxGeometry height="20" width="506.13" x="23" y="178" as="geometry" />
+          <mxGeometry height="20" width="506.13" x="23" y="171" as="geometry" />
         </mxCell>
         <mxCell id="kBAKJdvhPJrnRxYJMAPV-9" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="80" width="529.13" x="30" y="214" as="geometry" />
+          <mxGeometry height="80" width="529.13" x="30" y="207" as="geometry" />
         </mxCell>
         <mxCell id="kBAKJdvhPJrnRxYJMAPV-10" connectable="0" parent="kBAKJdvhPJrnRxYJMAPV-9" style="group" value="" vertex="1">
           <mxGeometry height="80" width="527.5" x="1.6299999999999955" as="geometry" />
