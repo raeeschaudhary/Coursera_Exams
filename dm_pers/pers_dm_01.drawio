@@ -73,7 +73,7 @@
         <mxCell id="M_lHMs2mSbK30lfflBeV-7" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;fontStyle=1" value="Age" vertex="1">
           <mxGeometry height="15" width="30" x="95" y="65" as="geometry" />
         </mxCell>
-        <mxCell id="M_lHMs2mSbK30lfflBeV-8" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;fontStyle=1" value="Crime" vertex="1">
+        <mxCell id="M_lHMs2mSbK30lfflBeV-8" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;fontStyle=1" value="Charge" vertex="1">
           <mxGeometry height="15" width="30" x="176" y="65" as="geometry" />
         </mxCell>
         <mxCell id="M_lHMs2mSbK30lfflBeV-9" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;fontStyle=1" value="Crime Degree" vertex="1">
@@ -130,10 +130,10 @@
         <mxCell id="M_lHMs2mSbK30lfflBeV-26" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontFamily=Helvetica;" value="27" vertex="1">
           <mxGeometry height="15" width="30" x="95" y="103" as="geometry" />
         </mxCell>
-        <mxCell id="M_lHMs2mSbK30lfflBeV-27" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;" value="Arrested;&lt;div&gt;no charge&lt;/div&gt;" vertex="1">
+        <mxCell id="M_lHMs2mSbK30lfflBeV-27" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;" value="Grand Theft" vertex="1">
           <mxGeometry height="15" width="101" x="140.5" y="104" as="geometry" />
         </mxCell>
-        <mxCell id="M_lHMs2mSbK30lfflBeV-28" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;" value="3rd Degree Felony" vertex="1">
+        <mxCell id="M_lHMs2mSbK30lfflBeV-28" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;" value="2nd Degree Felony" vertex="1">
           <mxGeometry height="15" width="101" x="244.5" y="104" as="geometry" />
         </mxCell>
         <mxCell id="M_lHMs2mSbK30lfflBeV-29" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontFamily=Helvetica;" value="6" vertex="1">
@@ -265,7 +265,7 @@
         <mxCell id="Vv8kcUbvljOnGFKPC7q2-21" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;fontStyle=1" value="Age" vertex="1">
           <mxGeometry height="15" width="30" x="935" y="66" as="geometry" />
         </mxCell>
-        <mxCell id="Vv8kcUbvljOnGFKPC7q2-22" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;fontStyle=1" value="Crime" vertex="1">
+        <mxCell id="Vv8kcUbvljOnGFKPC7q2-22" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;fontStyle=1" value="Charge" vertex="1">
           <mxGeometry height="15" width="30" x="1016" y="66" as="geometry" />
         </mxCell>
         <mxCell id="Vv8kcUbvljOnGFKPC7q2-23" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;fontStyle=1" value="Crime Degree" vertex="1">
@@ -322,10 +322,10 @@
         <mxCell id="Vv8kcUbvljOnGFKPC7q2-34" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontFamily=Helvetica;" value="27" vertex="1">
           <mxGeometry height="15" width="30" x="935" y="104" as="geometry" />
         </mxCell>
-        <mxCell id="Vv8kcUbvljOnGFKPC7q2-35" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;" value="Arrested;&lt;div&gt;no charge&lt;/div&gt;" vertex="1">
+        <mxCell id="Vv8kcUbvljOnGFKPC7q2-35" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;" value="Grand Theft" vertex="1">
           <mxGeometry height="15" width="101" x="980.5" y="105" as="geometry" />
         </mxCell>
-        <mxCell id="Vv8kcUbvljOnGFKPC7q2-36" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;" value="3rd Degree Felony" vertex="1">
+        <mxCell id="Vv8kcUbvljOnGFKPC7q2-36" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=Helvetica;" value="2nd Degree Felony" vertex="1">
           <mxGeometry height="15" width="101" x="1084.5" y="105" as="geometry" />
         </mxCell>
         <mxCell id="Vv8kcUbvljOnGFKPC7q2-37" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontFamily=Helvetica;" value="6" vertex="1">
@@ -427,7 +427,7 @@
         <mxCell id="Vv8kcUbvljOnGFKPC7q2-110" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=default;fontStyle=1;fontSize=20;fontFamily=corbel;fillColor=light-dark(#FFFFFF,#281D00);" value="Reason" vertex="1">
           <mxGeometry height="20" width="80" x="866.75" y="248" as="geometry" />
         </mxCell>
-        <mxCell id="Vv8kcUbvljOnGFKPC7q2-111" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#00293E;fontStyle=0;fontSize=20;fontFamily=corbel;" value="The individual has a high recidivism risk based on factors including age 27 and criminal history. The current charge is a third-degree felony, and prior offenses and age may contribute to the higher risk of reoffending." vertex="1">
+        <mxCell id="Vv8kcUbvljOnGFKPC7q2-111" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#00293E;fontStyle=0;fontSize=20;fontFamily=corbel;" value="The individual has a high recidivism risk based on factors including age 27 and criminal history. The current charge is a second-degree felony, and prior offenses and age may contribute to the higher risk of reoffending." vertex="1">
           <mxGeometry height="70" width="653" x="870" y="278" as="geometry" />
         </mxCell>
         <mxCell id="kBAKJdvhPJrnRxYJMAPV-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
